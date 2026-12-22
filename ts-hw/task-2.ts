@@ -5,7 +5,13 @@
     та призначити його тип об'єкту product.
 */
 
-const product = {
+interface Product {
+    title: string;
+    price: number;
+    description?: string; // "?" робить поле необов'язковим
+}
+
+const product: Product = {
     title: "Телефон",
     price: 1000
 };

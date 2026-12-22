@@ -6,3 +6,8 @@
 */
 
 const array = [1, 2, 3, 4, 5, 6];
+
+// Залишаємо лише числа, що діляться на 2 без остачі
+const even = array.filter((n) => n % 2 === 0);
+
+console.log(even); // [2, 4, 6]

@@ -13,3 +13,9 @@ interface User {
     age: number;
     email: string;
 }
+
+// Required робить усі поля обов'язковими
+type FullUser = Required<User>;
+
+// Partial робить усі поля необов'язковими
+type PartialUser = Partial<User>;

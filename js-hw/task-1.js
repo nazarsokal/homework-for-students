@@ -5,5 +5,13 @@
 */
 
 const person = {
-    
+    name: "Олександр",
+    age: 25,
+    // Вкладений об'єкт з адресою
+    address: {
+        city: "Київ",
+        street: "Хрещатик"
+    }
 };
+
+console.log(person.address.city); // Київ

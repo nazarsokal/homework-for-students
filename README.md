@@ -40,6 +40,44 @@ git clone <URL_вашого_форкнутого_репозиторію>
 - React Native встановлювати на комп’ютер не потрібно.  
 - Достатньо скористатися [Expo Snack](https://snack.expo.dev/) для запуску та перевірки коду.
 
+## Виконані завдання
+
+Усі завдання виконано, у коді додано коментарі з поясненнями.
+
+### js-hw
+| Файл | Рішення |
+|------|---------|
+| task-1 | Об'єкт `person` з вкладеним `address` |
+| task-2 | Інвертування рядка: `split("").reverse().join("")` |
+| task-3 | Сума масиву через `reduce` |
+| task-4 | Множення на 2 через `map` |
+| task-5 | Фільтрація парних чисел через `filter` |
+| task-6 | Функція `sum(a, b)` |
+| task-7 | Функція `calculate(x, y, callback)` з колбеками `add` / `subtract` |
+| task-8 | `if / else if / else` для перевірки числа |
+| task-9 | Цикл `for` від 1 до 10 |
+| task-10 | `Promise` з `resolve` / `reject` залежно від значення `x` |
+
+Запуск: `node js-hw/task-1.js` (аналогічно для інших файлів).
+
+### ts-hw
+| Файл | Рішення |
+|------|---------|
+| task-1 | Інтерфейс `User` |
+| task-2 | Інтерфейс `Product` з необов'язковим `description?` |
+| task-3 | Інтерфейс `Car` і масив `Car[]` |
+| task-4 | Типізована функція `add(a: number, b: number): number` |
+| task-5 | Інтерфейс `Person` з вкладеним `address` |
+| task-6 | `Required<User>` (`FullUser`) та `Partial<User>` (`PartialUser`) |
+| task-7 | `Pick` (`ProductPreview`) та `Omit` (`ProductWithoutDescription`) |
+| task-8 | Інтерфейс `Book` і функція `createBook` |
+
+### react-hw
+У `src/App.jsx` реалізовано запит до `https://jsonplaceholder.typicode.com/todos/1` через `fetch` у `useEffect`. Стани `task`, `error`, `loading` керують відображенням: повідомлення про завантаження, помилка або дані завдання (id, назва, статус виконання).
+
+### react-native-hw
+У `App.jsx` реалізовано `TextInput` (кількість завдань), `Button` (запит до `https://jsonplaceholder.typicode.com/todos?_limit=<число>`) та `FlatList` зі списком `title`. Стани `tasks`, `error`, `loading` відповідають за дані, помилку та індикацію завантаження. Код перевіряється в [Expo Snack](https://snack.expo.dev/).
+
 ## Як завантажити свої рішення назад
 
 1. Додайте змінені файли до індексу Git:

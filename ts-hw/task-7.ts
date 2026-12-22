@@ -14,3 +14,9 @@ interface Product {
     price: number;
     description: string;
 }
+
+// Pick залишає лише вказані ключі
+type ProductPreview = Pick<Product, "title" | "price">;
+
+// Omit прибирає вказані ключі
+type ProductWithoutDescription = Omit<Product, "description">;
